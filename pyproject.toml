@@ -1,0 +1,11 @@
+[project]
+name = 'ffmpeg-web'
+version = '0.1.0'
+description = 'ffmpeg web application'
+readme = 'README.md'
+dependencies = [
+  'flask',
+  'celery',
+  'python-ffmpeg',
+  'redis',
+]

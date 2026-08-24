@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block header %}
+    <h1>{% block title %} Shrinking... {% endblock %}</h1>
+{% endblock %}
+
+{% block content %}
+    <script>
+        const statusUrl = {{ url_for('status', id=id)|tojson }}
+        const downloadUrl = {{ url_for('download', id=id)|tojson }}
+        const ready = {{ ready|tojson }}
+    </script>
+
+    <script src="{{ url_for('static', filename='status.js') }}"></script>
+{% endblock %}
